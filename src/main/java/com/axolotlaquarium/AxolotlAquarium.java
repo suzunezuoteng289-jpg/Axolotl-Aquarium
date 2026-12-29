@@ -1,4 +1,3 @@
-
 package com.axolotlaquarium;
 
 import net.fabricmc.api.ModInitializer;
