@@ -19,3 +19,10 @@ public class AxolotlAquarium implements ModInitializer {
         LOGGER.info("Axolotl Aquarium has started!");
     }
 }
+@Override
+public void onInitialize() {
+    ModItems.registerItems();
+    ModBlocks.registerBlocks();
+
+    LOGGER.info("Axolotl Aquarium has started!");
+}
