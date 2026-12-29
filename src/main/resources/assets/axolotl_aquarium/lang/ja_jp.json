@@ -1,4 +1,7 @@
-
 {
-  "item.axolotl_aquarium.coral_fragment": "アクアリアのサンゴ片"
+  "item.axolotl_aquarium.coral_fragment": "アクアリアのサンゴ片",
+  "block.axolotl_aquarium.aquamarine_ore": "アクアマリン鉱石",
+  "block.axolotl_aquarium.coral_ore": "コーラル鉱石",
+  "block.axolotl_aquarium.prism_ore": "プリズム鉱石",
+  "block.axolotl_aquarium.abyss_ore": "アビス鉱石"
 }
