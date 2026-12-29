@@ -1,0 +1,36 @@
+
+name: Build Axolotl Aquarium
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.6'
+
+      - name: Build MOD
+        run: gradle build
+
+      - name: Upload MOD
+        uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: Axolotl-Aquarium
+          path: build/libs/*.jar
